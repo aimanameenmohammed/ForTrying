@@ -38,9 +38,10 @@
             // 
             // pictureBox2
             // 
-            this.pictureBox2.Location = new System.Drawing.Point(643, 26);
+            this.pictureBox2.Image = global::ForTrying.Properties.Resources.cross_64;
+            this.pictureBox2.Location = new System.Drawing.Point(735, 26);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(286, 213);
+            this.pictureBox2.Size = new System.Drawing.Size(327, 213);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 1;
             this.pictureBox2.TabStop = false;
@@ -48,27 +49,27 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::ForTrying.Properties.Resources.Add_Person_72;
-            this.pictureBox1.Location = new System.Drawing.Point(979, 98);
+            this.pictureBox1.Location = new System.Drawing.Point(1119, 98);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(80, 186);
+            this.pictureBox1.Size = new System.Drawing.Size(91, 186);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
             // pictureBox3
             // 
             this.pictureBox3.Image = global::ForTrying.Properties.Resources.Oday;
-            this.pictureBox3.Location = new System.Drawing.Point(156, 12);
+            this.pictureBox3.Location = new System.Drawing.Point(178, 12);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(286, 213);
+            this.pictureBox3.Size = new System.Drawing.Size(327, 213);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox3.TabIndex = 2;
             this.pictureBox3.TabStop = false;
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1236, 519);
+            this.ClientSize = new System.Drawing.Size(1413, 519);
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox1);
