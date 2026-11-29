@@ -34,10 +34,10 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::ForTrying.Properties.Resources.Calendar_32;
+            this.pictureBox1.Image = global::ForTrying.Properties.Resources.Add_Person_72;
             this.pictureBox1.Location = new System.Drawing.Point(693, 137);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(91, 50);
+            this.pictureBox1.Size = new System.Drawing.Size(91, 186);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
